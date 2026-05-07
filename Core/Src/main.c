@@ -140,6 +140,7 @@ int main(void)
 			  if (temp_frac < 0) temp_frac = -temp_frac;
 			  int len = sprintf(temp_str, "!TEMP:%d.%02d#", temp_int, temp_frac);
 			  uart_EspSendBytes((uint8_t*)temp_str, len);
+			  lcd_ShowFloatNum(10, 90, temp, 4, GREEN, BLACK, 16);
 		  }
 	  }
 
